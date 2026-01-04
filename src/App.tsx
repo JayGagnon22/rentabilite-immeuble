@@ -1,4 +1,9 @@
-import React, { useMemo, useState } from "react";
+import
+ { useMemo, useState } 
+from
+ 
+"react"
+;
 
 // Minimalist Rental Property Profitability Calculator (FR)
 // - Computes: Effective Gross Income, Operating Expenses, NOI, Debt Service, Cash Flow, CoC, Cap Rate, DSCR
